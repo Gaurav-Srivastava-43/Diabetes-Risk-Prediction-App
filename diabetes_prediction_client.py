@@ -20,7 +20,7 @@ def display():
 
     st.title("DIABETES RISK PREDICTION")
 
-    st.image("Assets\\cover-pic.avif")
+    st.image("Assets/cover-pic.avif")
 
     st.write(
         "Enter the patient's medical, demographic and lifestyle "
